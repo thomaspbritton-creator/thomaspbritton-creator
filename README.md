@@ -1,25 +1,34 @@
 # Tom Britton
+**Senior Customer Success Manager · Enterprise cybersecurity sales · AI enablement**
 
-## Raise the floor, not just the ceiling.
+I work with security teams on what happens after they buy software. I help them get it deployed, work through technical problems and decide where expanding their investment makes sense. I’m responsible for renewals and growth, so I have to be able to explain the value to an executive and work through the details with the people using the product.
 
-I never set out to become good at AI. I became interested in it because I kept encountering problems that I didn't have the tools to solve. Slow communication, disconnected business systems, gaps in product functionality, and frustrations from colleagues who lacked the time, visibility, or technical knowledge to operate as effectively as they wanted.
+I got into AI because I kept running into the same problem before customer calls. Somewhere between the CRM, my inbox and the last meeting, someone had made a commitment. Finding it took longer than it should have. And if I handed that account to a teammate tomorrow, they’d have to do the digging all over again.
 
-Over eight years in enterprise cybersecurity, I've progressed from sales development to Senior Customer Success Manager, managing a multimillion-dollar portfolio while driving retention, expansion, technical adoption, and executive engagement. That experience has given me a firsthand understanding of the challenges that exist across sales organizations, from individual contributors to senior leadership.
+I started building workflows and teaching colleagues how to check the results. My goal is to **raise the floor, not just the ceiling**. A new rep should be able to walk into a customer conversation prepared without having to become an AI expert first.
 
-My interests have increasingly extended beyond managing my own customers. Alongside my customer success responsibilities, I serve on an internal AI Subject Matter Expert team, designing AI-assisted applications, reusable skills, and automated workflows that address operational inefficiencies. My work has included customer intelligence systems, vulnerability response workflows, CRM automation, personalized communication tools, and governance frameworks.
+## A walkthrough with a fictional customer
 
-I've dedicated a significant portion of my time to testing, troubleshooting, mentoring colleagues, and translating business requirements into technical solutions. Much of this work was self-initiated. I saw problems, identified opportunities to improve them, and invested my time in building solutions that could benefit the people around me.
+Imagine you’re picking up Northstar Demo ahead of a business review. Here’s what my **Account Intelligence Workspace** brings together.
 
-That mindset extends into my personal life as well. I've explored how AI can reduce administrative burdens, simplify decision-making, and make everyday responsibilities more manageable. Whether I'm addressing a personal inconvenience or an organizational challenge, my approach is fundamentally the same: understand the problem, challenge the existing process, build a solution, and determine whether it actually works.
+| Evidence | What I’d do with it |
+| --- | --- |
+| The CRM shows Gateway onboarding is complete. | Ask what’s working since launch. |
+| A meeting note says the cloud rollout needs a change window. | Find out who can confirm the date. |
+| A document lists an architecture review as an open commitment. | Check whether it’s scheduled before promising another meeting. |
+| An email requests deployment planning. | Offer a working session. A request for help alone doesn’t establish buying intent. |
 
-I don't believe the future of AI enablement should depend on everyone becoming proficient in AI. Instead, I want to build systems that make its capabilities accessible to people regardless of their experience, technical knowledge, or interest in the technology itself.
+The prototype shows the source behind each item and previews additions to the existing notes. The reviewer can export a local draft. It has no access to a live CRM.
 
-I'm continuing to expand my technical knowledge through independent development, exploring MCP integrations, agent architecture, workflow orchestration, application development, and AI governance. My personal portfolio is an extension of that effort, providing an environment where I can experiment, test ideas, and share what I learn.
+## Other questions I’m working on
 
-My long-term objective is to become a driving force in how organizations adopt and operationalize AI, particularly within sales and customer-facing functions. I want to help leadership scale its vision, give managers greater visibility, and equip individual contributors with the resources they need to succeed.
+- **Vulnerability Intelligence Agent** — What can we tell a customer with confidence? In the fictional example, four advisories produce three possible product matches. One needs urgent review. The fourth stays unassessed. A product name alone can’t establish exposure.
+- **Agent Governance Toolkit** — What did the reviewer actually approve? The demo separates the person proposing a change from the reviewer and rejects a changed or expired approval.
+- **Signal Send** — Who should be left out? Five fictional contacts match a segment. Three are excluded by the contact rules. The result is two drafts and no outgoing mail.
+- **AI Enablement Skills** — Can a rep trace a QBR claim back to its source? The checker validates references and flags missing structure. A person still has to decide whether the evidence supports the conclusion.
 
-To me, the greatest measure of organizational enablement isn't how much more productive you can make your highest performers. It's how significantly you can elevate the minimum operating level of the entire organization.
+## How I build
 
-## What I'm building
+These are independent learning projects using fictional records and public information. I use AI extensively to write code and tests. My focus is on choosing the problem, defining the workflow, challenging the output and deciding where a person needs to step in. I’m building my Python, Git and Model Context Protocol (MCP) skills along the way.
 
-My independent portfolio explores evidence-first cybersecurity intelligence, account intelligence, AI governance, controlled communication workflows, and reusable enablement skills. These projects are AI-assisted prototypes built with public or fictional data. They remain private while I review and test them, and they are separate from my employer's systems and materials.
+The five source repositories are private. The examples here describe local prototypes, separate from my employer’s tools and customer data.
